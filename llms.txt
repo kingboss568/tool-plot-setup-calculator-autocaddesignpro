@@ -1,0 +1,45 @@
+Plot Setup Calculator
+
+Plot Setup Calculator is a practical design system workspace for UI lead teams who need a working tool, reference pages, exportable notes, and SEO-ready guidance in one static site.
+
+Key sections:
+- https://plot.autocaddesignpro.com/
+- https://plot.autocaddesignpro.com/tool/
+- https://plot.autocaddesignpro.com/workspace/
+- https://plot.autocaddesignpro.com/reports/
+- https://plot.autocaddesignpro.com/guides/
+- https://plot.autocaddesignpro.com/library/
+- https://plot.autocaddesignpro.com/templates/
+- https://plot.autocaddesignpro.com/compare/
+- https://plot.autocaddesignpro.com/checklists/
+- https://plot.autocaddesignpro.com/integrations/
+- https://plot.autocaddesignpro.com/settings/
+- https://plot.autocaddesignpro.com/plans/
+- https://plot.autocaddesignpro.com/faq/
+- https://plot.autocaddesignpro.com/privacy/
+- https://plot.autocaddesignpro.com/about/
+- https://plot.autocaddesignpro.com/guides/check-color-contrast-1/
+- https://plot.autocaddesignpro.com/guides/build-a-type-scale-2/
+- https://plot.autocaddesignpro.com/guides/draft-a-brand-kit-3/
+- https://plot.autocaddesignpro.com/guides/define-spacing-tokens-4/
+- https://plot.autocaddesignpro.com/guides/compare-component-options-5/
+- https://plot.autocaddesignpro.com/guides/export-design-notes-6/
+- https://plot.autocaddesignpro.com/guides/check-color-contrast-7/
+- https://plot.autocaddesignpro.com/guides/build-a-type-scale-8/
+- https://plot.autocaddesignpro.com/guides/draft-a-brand-kit-9/
+- https://plot.autocaddesignpro.com/guides/define-spacing-tokens-10/
+- https://plot.autocaddesignpro.com/guides/compare-component-options-11/
+- https://plot.autocaddesignpro.com/guides/export-design-notes-12/
+- https://plot.autocaddesignpro.com/guides/check-color-contrast-13/
+- https://plot.autocaddesignpro.com/guides/build-a-type-scale-14/
+- https://plot.autocaddesignpro.com/guides/draft-a-brand-kit-15/
+- https://plot.autocaddesignpro.com/guides/define-spacing-tokens-16/
+- https://plot.autocaddesignpro.com/guides/compare-component-options-17/
+- https://plot.autocaddesignpro.com/guides/export-design-notes-18/
+- https://plot.autocaddesignpro.com/guides/check-color-contrast-19/
+- https://plot.autocaddesignpro.com/guides/build-a-type-scale-20/
+- https://plot.autocaddesignpro.com/guides/draft-a-brand-kit-21/
+- https://plot.autocaddesignpro.com/guides/define-spacing-tokens-22/
+- https://plot.autocaddesignpro.com/guides/compare-component-options-23/
+- https://plot.autocaddesignpro.com/guides/export-design-notes-24/
+- https://plot.autocaddesignpro.com/guides/check-color-contrast-25/
